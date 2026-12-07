@@ -1,24 +1,26 @@
 {
-  "Name": "No effect of rhythmic visual stimulation on experimental pain perception\n",
-  "BIDSVersion": "1.9.0",
   "Authors": [
     "Roy, N.",
     "Coll, MP",
     "Coll LAB"
   ],
+  "BIDSVersion": "1.9.0",
+  "DatasetDOI": "10.82901/nemar.on006897",
   "EthicsApprovals": [
     "CIUSSS-CN 2024-2922"
   ],
-  "License": "CC0",
   "Funding": [
     "Quebec Pain Research Network (QPRN)",
     "Fonds de recherche du Québec (FRQ)"
   ],
-  "DatasetDOI": "10.82901/nemar.on006897",
+  "License": "CC0",
+  "Name": "No effect of rhythmic visual stimulation on experimental pain perception\n",
   "SourceDatasets": [
     {
-      "DOI": "doi:10.18112/openneuro.ds006897.v1.0.0"
+      "DOI": "doi:10.18112/openneuro.ds006897.v1.0.1",
+      "URL": "https://openneuro.org/datasets/ds006897/versions/1.0.1",
+      "Version": "1.0.1"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "2.0.0"
 }
